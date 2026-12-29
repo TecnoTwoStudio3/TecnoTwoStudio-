@@ -1,0 +1,3 @@
+import {EMAIL} from "../../lib/data";
+export const metadata={title:"Privacy | TecnoTwoStudio"};
+export default function P(){return <section className="wrap max-w-2xl grid gap-4"><h1>Privacy</h1><p>Titolare: TecnoTwoStudio, contatto {EMAIL}.</p><p>Usiamo i dati del modulo solo per rispondere alla tua richiesta e preparare un preventivo (art. 6.1.b GDPR).</p><p>L’invio passa dal servizio Web3Forms, che può trattare dati fuori dall’Unione europea, e arriva nella nostra casella Gmail.</p><p>Conserviamo le richieste per il tempo necessario a gestirle, al massimo 12 mesi se non nasce una collaborazione.</p><p>Puoi chiedere accesso, correzione o cancellazione scrivendoci, e presentare reclamo al Garante. Il sito non usa cookie di profilazione.</p></section>}

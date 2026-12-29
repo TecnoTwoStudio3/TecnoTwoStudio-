@@ -1,0 +1,3 @@
+import {Rows,Cta} from "../../components/ui";
+export const metadata={title:"Chi siamo | TecnoTwoStudio"};
+export default function P(){return <section className="wrap"><h1>Siamo in due</h1><p className="my-8 max-w-xl">TecnoTwoStudio è uno studio creativo: parli direttamente con chi realizza il tuo progetto.</p><Rows items={[["Filosofia","Prima la chiarezza, poi l’effetto."],["Metodo","Ascolto, proposta, realizzazione, revisione, consegna."],["Dettagli","Controlliamo testi, tempi e resa su telefono."],["Qualità","Preferiamo un lavoro ben finito a molte promesse."]]}/><Cta label="Parliamo del tuo progetto"/></section>}

@@ -1,0 +1,2 @@
+import Hero from "../components/Hero";import {Rows,Cta} from "../components/ui";
+export default function P(){return <><Hero/><section id="servizi" className="wrap"><h2>Due mestieri, un solo studio</h2><Rows items={[["Web design","Siti aziendali, vetrina, restyling e progetti su misura."],["Video editing","Shorts, video lunghi, TikTok e Reels."]]}/><Cta label="Parliamo del tuo progetto"/></section></>}

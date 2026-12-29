@@ -1,0 +1,27 @@
+@import "tailwindcss";
+:root{--blue:#2453ff;--coal:#14161c}
+body{background:#000;color:#fff;font-family:'Manrope Variable',sans-serif;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:'Unbounded Variable',sans-serif;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,7vw,5rem);line-height:1.08;font-weight:600}
+h2{font-size:clamp(1.4rem,3.5vw,2.4rem);margin-bottom:1.5rem}
+@layer components{
+.wrap{max-width:72rem;margin:auto;padding:4rem 1.25rem}
+.btn{display:inline-block;padding:.85rem 1.4rem;background:var(--blue);border:1px solid var(--blue);font-weight:700}
+.ghost{background:none;border-color:#555}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1rem;padding:1.5rem 0;border-top:1px solid #2a2d36}
+.stage{height:18rem;perspective:800px;display:grid;place-items:center}
+.plane{grid-area:1/1;width:11rem;height:11rem;border:2px solid var(--blue);box-shadow:0 0 60px #2453ff88;animation:spin 14s linear infinite}
+.plane+.plane{border-color:#fff;animation-direction:reverse}
+.device{background:var(--coal);border:6px solid #2a2d36;border-radius:.6rem;padding:.8rem}
+.device i{display:block;height:.6rem;margin:.5rem 0;background:#3a3f4d}
+.device i:first-child{height:4rem;background:linear-gradient(110deg,var(--blue),#000)}
+.cine{background:var(--coal);border-block:2.5rem solid #000}
+.frame{aspect-ratio:9/16;background:linear-gradient(#000,#14215c);position:relative;overflow:hidden}
+.frame:after{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:#fff;animation:scan 4s linear infinite}
+input,select,textarea{width:100%;background:var(--coal);border:1px solid #3a3f4d;padding:.8rem}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+}
+@keyframes spin{from{transform:rotateX(55deg) rotateZ(0)}to{transform:rotateX(55deg) rotateZ(360deg)}}
+@keyframes scan{to{left:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media(max-width:640px){.row{grid-template-columns:1fr}}
